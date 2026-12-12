@@ -1,16 +1,13 @@
-## Hi there 👋
+# Tank Metrics
 
-<!--
-**luzzoni47-ai/luzzoni47-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Free business and money calculators for India — 100+ tools for EMI, GST,
+valuation, EBITDA, burn rate, margins and more. No login, no signup.
 
-Here are some ideas to get you started:
+🔗 **[tankmetrics.in](https://tankmetrics.in)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [All calculators](https://tankmetrics.in/#tools)
+- [Toolkits](https://tankmetrics.in/#categories)
+- [Blog and guides](https://tankmetrics.in/blog)
+
+Every formula is documented and reviewed. Built for founders, students and
+small business owners.
